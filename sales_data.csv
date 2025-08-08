@@ -1,0 +1,9 @@
+OrderID,Date,Region,Category,Product,Quantity,UnitPrice
+1001,2024-01-15,North,Electronics,Smartphone,5,200
+1002,2024-02-20,South,Fashion,Shirt,10,25
+1003,2024-03-18,East,Home,Fan,3,100
+1004,2024-04-22,West,Fashion,Trousers,6,30
+1005,2024-05-10,North,Electronics,Laptop,2,1000
+1006,2024-06-05,South,Home,Microwave,4,150
+1007,2024-06-15,East,Fashion,Watch,8,50
+1008,2024-07-01,West,Electronics,Headphones,10,80

@@ -1,0 +1,16 @@
+import streamlit as st
+st.title("Text Elements")
+st.header("Streamlit Header")
+st.subheader("Subheader")
+st.markdown("**Bold** or _italic_ text")
+st.write("This is your first streamlit app")
+st.title("Input Widgets")
+name =st.text_input("Enter your name")
+age = st.number_input("Enter your age",min_value=5,max_value=120)
+hobby  = st.selectbox("Select hobby",["Coding","Designing","Game"])
+st.title("Buttons & Sliders")
+if st.button("Click me"):
+    st.success("You Clicked me")
+slider_val = st.slider("Choose a value",0,100)
+st.title("File Upload")
+uploaded_file = st.file_uploader("Upload a CSA")
